@@ -1,0 +1,86 @@
+:root{
+    --border-radius:0.3rem;
+    --background-primary-light: #e6e6e6;
+    --background-secondary-light: #ffffff;
+    --butotn-primary:#3474ff;
+}
+
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: var(--background-primary-light);
+}
+
+main{
+    padding: 1rem;
+    border-radius: var(--border-radius);
+    background-color: var(--background-secondary-light);
+    max-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+h1{
+    margin-top: 5px;
+    text-align: center;
+}
+
+#task-form{
+    display: grid;
+    grid-template-columns: 5fr 1fr;
+    gap: 10px;
+}
+
+#task-input{
+    padding:2px 5px;
+    border-radius: var(--border-radius);
+    border: 1px solid;
+}
+
+#task-button{
+    cursor: pointer;
+    background-color: var(--butotn-primary);
+    border-radius: var(--border-radius);
+    border: none;
+    padding: 0.5rem;
+    color: #e6e6e6;
+}
+
+.task-view{
+    flex: 1;
+    margin-top: 0.8rem;
+    border-radius: var(--border-radius);
+    overflow-y: auto;
+    border: 1px solid;
+    border-color: var(--background-primary-light);
+    min-height: 0;
+}
+
+#task-list{
+    padding: 0.1rem 0.34em;
+    margin: 0rem;
+    background-color: var(--background-primary-light);
+    border-radius: var(--border-radius);
+
+}
+
+li{
+    list-style: none;
+    padding: 1rem;
+    margin: 5px 0px;
+    border-radius: var(--border-radius);
+    background-color: var(--background-secondary-light);
+}
+
+li span{
+    cursor: pointer;
+}
